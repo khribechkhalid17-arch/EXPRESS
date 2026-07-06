@@ -32,7 +32,7 @@ app.get('/',function(req,res){
     res.render('acceuil',{
         titre:'Acceuil',
         active:'acceuil',
-        messageBienvenue:'Bonjour et bienvenue chez nous.',
+        messageBienvenue:'welcome',
         nombreVisites:42
     });
 });
@@ -41,8 +41,8 @@ app.get('/services',function(req,res){
         tire:'nos services',
         active:'services',
         services:[
-            {nom:'Création de sites Web',prix:'50000 da',icone:'💻'},
-            {nom:'Design graphique',prix:'40000 da',icone:'🎨'},
+            {nom:'Création de sites Web',prix:'5000 dh',icone:'💻'},
+            {nom:'Design graphique',prix:'4000 dh',icone:'🎨'},
         ]
     });
 });
@@ -52,7 +52,7 @@ app.get('/contact',function(req,res){
         titre:'Nous Contacter',
         active:'contact',
         estOuvert:true,
-        email:'bouzida@gmail.com'
+        email:'khalid@gmail.com'
     });
 });
 
